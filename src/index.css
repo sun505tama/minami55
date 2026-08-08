@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Noto Sans JP', sans-serif;
+}
+
+.font-serif {
+  font-family: 'Shippori Mincho', serif;
+}
