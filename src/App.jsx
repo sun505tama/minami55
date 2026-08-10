@@ -411,11 +411,10 @@ function Header({ page, onNavigate }) {
 function Hero({ onNavigate }) {
   return (
     <section className="relative">
-      <PlaceholderImage
-        label="朝霧に包まれた畑の風景"
-        className="aspect-[4/5] w-full sm:aspect-[16/9]"
-        bgClassName="bg-[#2D4A3A]"
-        iconClassName="h-16 w-16 text-[#FAF7F2]/30"
+      <img
+        src="/images/hero.jpg"
+        alt="朝採れの野菜が並ぶ畑の恵み"
+        className="aspect-[4/5] w-full object-cover sm:aspect-[16/9]"
       />
       <div className="absolute inset-0 bg-[#2B2B26]/30" aria-hidden="true" />
       <div className="absolute inset-0 flex flex-col items-center justify-center px-6 text-center text-[#FAF7F2]">
